@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:riverpod_practice/SearchExmaple.dart';
-import 'package:riverpod_practice/TodoApp.dart';
+import 'package:riverpod_practice/FutureProvider.dart';
 
 void main() {
   runApp(const MyApp());
@@ -18,7 +17,7 @@ class MyApp extends StatelessWidget {
         theme: ThemeData(
           colorScheme: .fromSeed(seedColor: Colors.deepPurple),
         ),
-        home: TodoApp(),
+        home: FutureProviderScreen(),
       ),
     );
   }
