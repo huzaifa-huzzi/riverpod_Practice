@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:riverpod_practice/SliderExample.dart';
-import 'package:riverpod_practice/StateProvider.dart';
+import 'package:riverpod_practice/SearchExmaple.dart';
+import 'package:riverpod_practice/TodoApp.dart';
 
 void main() {
   runApp(const MyApp());
@@ -14,10 +14,11 @@ class MyApp extends StatelessWidget {
     return ProviderScope(
       child: MaterialApp(
         title: 'Flutter Demo',
+        debugShowCheckedModeBanner: false,
         theme: ThemeData(
           colorScheme: .fromSeed(seedColor: Colors.deepPurple),
         ),
-        home: SliderExampleScreen(),
+        home: TodoApp(),
       ),
     );
   }
